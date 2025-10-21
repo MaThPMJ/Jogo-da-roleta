@@ -24,7 +24,7 @@ def gerarDuzia(inicio):
 
 # Função principal
 def main():
-    print("=== SIMULADOR DE ROLETA SIMPLIFICADO ===")
+    print("=== Roleta da Sorte ===")
     print("Regra: se sair 0, a banca ganha tudo.\n")
 
     valores = []
